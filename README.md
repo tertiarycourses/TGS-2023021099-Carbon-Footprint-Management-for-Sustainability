@@ -6,7 +6,7 @@ Professional WSQ courseware for identifying carbon-emission hotspots, prioritisi
 |---|---|
 | Course code | `TGS-2023021099` |
 | Programme | WSQ |
-| Duration | 2 days / 16 hours (plus 2 hours of assessment) |
+| Duration | 2 days / 16 hours, including 2 hours of assessment |
 | Skills Framework | Carbon Footprint Management — `PRE-ENV-4001-1.1` |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-carbon-footprint-management-for-sustainability.html) |
 | Funding | Up to 70% WSQ course-fee funding for eligible learners and employers. Eligibility and terms apply; see the course page. |
